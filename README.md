@@ -38,3 +38,15 @@ A private Sites project was registered as **Neonite — One T-shirt, more days**
 To resume publication in this chat once the Sites source connection is available, say: “Publish the existing Neonite site in site/neonite; reuse its project ID.” The remaining steps are to refresh its repository credential, push and package this source, deploy the saved version privately, and return the confirmed live URL. To share a web link with classmates afterward, explicitly request that Sites grant the intended audience access, then copy the confirmed deployed URL. A private owner-only URL alone does not grant them access.
 
 The requested fallback is `Neonite_site.html`; it is complete and locally previewable now. Desktop and phone preview screenshots are in `site/qa`.
+
+
+## November 28, 2026 update
+
+- Centered contrasting NEONITE wordmarks on all three shirt styles and their alternate views.
+- Both cotton close-ups now show the printed wordmark.
+- Two New York lifestyle photographs include diverse adult men and women wearing the collection. Main hero and secondary lifestyle photograph are 896 × 504 (16:9).
+- Warm beige background (#E4D2B9), live HTML hero text over a dark gradient, updated New York copy.
+- Alternate product views open using native details controls; all twelve image assets are included.
+- Updated dist source, images directory, brand guide, and standalone Neonite_site.html.
+- Static validation passed for images, alt labels, anchor targets, and 16:9 dimensions. Browser verification unavailable: browser runtime reported missing usable CODEX_CLI_PATH.
+- Publication retry blocked: source helper could not resolve git.chatgpt-team.site. Existing Site ID preserved; no deployment occurred.

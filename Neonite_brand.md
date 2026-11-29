@@ -8,7 +8,7 @@ Neonite makes T-shirts for people aged 25 to 40 who want comfortable clothes tha
 
 **Four colors:** Bone white (#E9E3D7), deep sage green (#4E6253), and soft black (#292B29) are the shirt colors; warm stone (#D3CEC4) is a fourth color for packaging and photo backgrounds only. These codes are starting references; final fabric colors need physical samples.
 
-**Photos:** Use natural window light, quiet rooms, and plain backgrounds. Photograph people standing, sitting, and walking in ordinary trousers or jeans. Show the whole outfit, then the shirt from the front and back, plus a close view of its cotton texture and stitching. Keep the shirt untied so its true length is clear, and state the model's height and size.
+**Photos:** Use New York brownstone streets, cast-iron fire escapes, warm beige concrete, and natural editorial light. Include diverse men and women in lifestyle photography. Photograph people standing, sitting, and walking in ordinary trousers or jeans. Show the whole outfit, then the shirt from the front and back, plus a close view of its cotton texture and stitching. Keep the shirt untied so its true length is clear, and state the model's height and size.
 
 **Voice:** Short, specific, and calm; describe how the shirt fits and what it is made from. Explain care plainly and make durability claims only after testing.
 
@@ -20,7 +20,7 @@ Three example sentences:
 
 ## 3. The three T-shirts
 
-These are proposed designs and target retail prices in USD, subject to sampling and production costs. All three have plain fronts, with Neonite identified only on the inside neck label. The collection uses clear fit descriptions, a small color range, and visible fabric details—the general patterns taken from the research.
+These are proposed designs and target retail prices in USD, subject to sampling and production costs. All three carry the spaced NEONITE wordmark centered on the front chest, with contrasting bone-white ink on sage and soft black, and soft-black ink on bone white. The collection uses clear fit descriptions, a small color range, and visible fabric details—the general patterns taken from the research.
 
 ### Room Tee — men's relaxed everyday tee
 
@@ -48,6 +48,6 @@ These are proposed designs and target retail prices in USD, subject to sampling 
 
 ## 4. Logo idea
 
-- **Spaced name:** Set NEONITE in small uppercase letters with even spacing and simple, straight strokes, used on the inside label and packaging.
+- **Spaced name:** Set NEONITE in small uppercase letters with even spacing and simple, straight strokes, used centered on the chest, as well as on the inside label and packaging.
 - **Fold mark:** Use two offset right angles to suggest a folded cloth corner, with the full name printed separately underneath.
 - **Stitch mark:** Use three short parallel dashes above a small NEONITE name to suggest rows of stitching.
